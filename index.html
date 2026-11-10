@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Portfolio of Khanah Khadeeja PK, computer science student and data analytics enthusiast.">
+<title>Khanah Khadeeja PK – Data Analytics Enthusiast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--card:#fff;--ink:#0f1c2e;--muted:#5d6b80;--line:#dfe6f0;--b:#2563eb;--t:#0d9488;--o:#f59e0b;--p:#7c3aed;--soft:#eaf1ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#f4f7fb}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif;
+ background-image:radial-gradient(#cdd8e8 1px,transparent 1px);background-size:22px 22px}
+a{color:var(--b)}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top b{font-weight:800;font-size:18px}
+.top nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
+.top nav a:hover{color:var(--b)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:36px 0 56px}
+.tag{display:inline-flex;align-items:center;gap:8px;font:500 13px "JetBrains Mono",monospace;background:var(--soft);color:var(--b);padding:6px 12px;border-radius:8px;margin-bottom:20px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--t)}
+h1{font-size:clamp(40px,6.4vw,70px);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin:0 0 18px}
+h1 span{background:linear-gradient(90deg,var(--b),var(--t));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:20px;max-width:30em;margin:0 0 22px}
+.code{font:400 14px/1.7 "JetBrains Mono",monospace;background:#0f1c2e;color:#cfe0ff;border-radius:12px;padding:14px 18px;margin:0 0 26px;max-width:30em;overflow-x:auto}
+.code b{color:#7dd3fc;font-weight:500}.code u{text-decoration:none;color:#fcd34d}.code s{text-decoration:none;color:#6ee7b7}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.fill{background:var(--b);border-color:var(--b);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 12px 32px -20px rgba(15,28,46,.35)}
+.dash h2{font:500 12px "JetBrains Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+.kpi{border-radius:12px;padding:12px 14px;background:var(--soft)}
+.kpi:nth-child(2){background:#e1f6f3}.kpi:nth-child(3){background:#fff3dc}.kpi:nth-child(4){background:#f0e9ff}
+.kpi b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.kpi span{font-size:13px;color:var(--muted)}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:110px 1fr 24px;align-items:center;gap:10px;font-size:14px}
+.bar div{height:14px;border-radius:7px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:7px;width:0;transition:width 1s ease}
+.bar em{font:500 13px "JetBrains Mono",monospace;font-style:normal;color:var(--muted)}
+section{padding:60px 0 0}
+.eyebrow{font:500 13px "JetBrains Mono",monospace;color:var(--b);margin-bottom:6px}
+h2.s{font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.02em;margin:0 0 24px}
+p{margin:0 0 14px;max-width:64ch}
+.muted{color:var(--muted)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0;list-style:none}
+.chips li{font:500 12.5px "JetBrains Mono",monospace;padding:4px 10px;border-radius:7px;background:var(--soft);color:var(--b)}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proj{position:relative;overflow:hidden}
+.proj::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--b)}
+.proj.t::before{background:var(--t)}.proj.o::before{background:var(--o)}.proj.p::before{background:var(--p)}
+.proj h3{font-size:21px;font-weight:700;margin:0 0 6px}
+.proj p{color:var(--muted);margin:0}
+.proj.wide{grid-column:1/-1}
+.st{display:inline-block;font:500 12px "JetBrains Mono",monospace;background:#fff3dc;color:#9a5b00;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+.tlw{overflow-x:auto}
+.tlw svg{min-width:640px;width:100%;height:auto;display:block}
+.tlw text{font:400 12px Inter,sans-serif;fill:var(--muted)}
+.tlw .l{font-weight:600;fill:var(--ink);font-size:13px}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.sk h3{font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 4px}
+.ex{display:grid;gap:0}
+.ex div{padding:16px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;gap:16px}
+.ex div:first-child{border:0;padding-top:0}
+.ex time{font:400 13px "JetBrains Mono",monospace;color:var(--muted);padding-top:3px}
+.ex b{font-weight:700}
+.ex span{display:block;color:var(--muted)}
+footer{margin-top:72px;background:var(--ink);color:#fff;padding:64px 0 56px}
+footer h2{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:-.02em;margin:0 0 16px;max-width:16em;line-height:1.1}
+footer .lk{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:500}
+footer a{color:#9ec5ff}
+@media (max-width:860px){
+ .hero,.two,.pg,.sk{grid-template-columns:1fr}.top nav{display:none}.ex div{grid-template-columns:1fr;gap:2px}
+ .bar{grid-template-columns:96px 1fr 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><b>K. Khadeeja</b>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+
+  <header class="hero">
+    <div>
+      <div class="tag"><i></i>open to internships</div>
+      <h1>Turning data and maths into <span>insight</span>.</h1>
+      <p class="lead">I’m Khanah Khadeeja PK, a computer science student and data analytics enthusiast who builds with Python, web tools and AI.</p>
+      <pre class="code" aria-hidden="true"><b>SELECT</b> <u>interests</u>
+<b>FROM</b>   khanah
+<b>WHERE</b>  topic <b>IN</b> (<s>'data'</s>, <s>'maths'</s>, <s>'AI'</s>);</pre>
+      <div class="cta"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="https://github.com/khanahkhadeejapk" rel="noopener">GitHub</a><a class="btn" href="#contact">Contact</a></div>
+    </div>
+    <aside class="card dash" aria-label="Summary dashboard">
+      <h2>Snapshot</h2>
+      <div class="kpis">
+        <div class="kpi"><b>8.39</b><span>CGPA in B.Tech</span></div>
+        <div class="kpi"><b>Top 20</b><span>at my college</span></div>
+        <div class="kpi"><b>5</b><span>projects</span></div>
+        <div class="kpi"><b>8</b><span>workshops, internships and certificates</span></div>
+      </div>
+      <h2>Projects by type</h2>
+      <div class="bars" id="bars"></div>
+    </aside>
+  </header>
+
+  <section id="about">
+    <div class="eyebrow">01 / about</div><h2 class="s">About me</h2>
+    <div class="two">
+      <div>
+        <p>I’m a B.Tech student at MEA Engineering College, Perinthalmanna, with a CGPA of 8.39 and a place among the top 20 students.</p>
+        <p class="muted">My coursework covers calculus, linear algebra, probability and discrete mathematics, and I like exploring how they apply in computing and data analysis. I also enjoy explaining maths ideas in an intuitive way.</p>
+      </div>
+      <div class="card"><div class="eyebrow">recent</div><b>Data Analytics Job Simulation</b><span class="muted" style="display:block">Deloitte via Forage, August 2026: practical tasks in data analysis and forensic technology.</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="eyebrow">02 / projects</div><h2 class="s">Things I’ve built</h2>
+    <div class="pg">
+      <article class="card proj wide"><h3>Smart LMS <span class="st">in progress</span></h3><p>A smart learning management system combining RAG and NL2SQL, so questions asked in plain language can be answered from course content or structured data.</p><ul class="chips"><li>RAG</li><li>NL2SQL</li><li>AI</li></ul></article>
+      <article class="card proj t"><h3>MindCheck</h3><p>A web application that helps detect mental disorders.</p><ul class="chips"><li>web app</li><li>health</li></ul></article>
+      <article class="card proj o"><h3>CareNest</h3><p>A website supporting palliative care services.</p><ul class="chips"><li>website</li><li>healthcare</li></ul></article>
+      <article class="card proj p"><h3>ChatBot</h3><p>A chatbot built with Ollama.</p><ul class="chips"><li>Ollama</li><li>AI</li></ul></article>
+      <article class="card proj"><h3>LuxuryHotels</h3><p>A website for a hotel management system.</p><ul class="chips"><li>website</li><li>management system</li></ul></article>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="eyebrow">03 / journey</div><h2 class="s">Education and experience, 2018 to now</h2>
+    <div class="card tlw"><svg id="tl" viewBox="0 0 720 250" role="img" aria-label="Timeline of education from 2018, the 2025 IEEE EMBS internship and the August 2026 Deloitte simulation."></svg></div>
+  </section>
+
+  <section id="education">
+    <div class="eyebrow">04 / education</div><h2 class="s">Academic record</h2>
+    <div class="card ex">
+      <div><time>2023 – present</time><p><b>B.Tech, MEA Engineering College, Perinthalmanna</b><span>CGPA 8.39 · ranked among the top 20 toppers.</span></p></div>
+      <div><time>2020 – 2022</time><p><b>Higher Secondary, Crescent HSS Ozhukur</b><span>95.6%</span></p></div>
+      <div><time>2018 – 2020</time><p><b>Secondary, Crescent HSS Ozhukur</b><span>Full A+ in all subjects.</span></p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="eyebrow">05 / skills</div><h2 class="s">Toolkit</h2>
+    <div class="sk">
+      <div class="card"><h3>Data and tools</h3><ul class="chips"><li>Python</li><li>Data visualization</li><li>Excel / Google Sheets</li><li>VS Code</li><li>Web development</li></ul></div>
+      <div class="card"><h3>Languages</h3><ul class="chips"><li>C</li><li>Java</li><li>Python</li></ul></div>
+      <div class="card"><h3>Mathematics</h3><ul class="chips"><li>Calculus</li><li>Linear algebra</li><li>Probability</li><li>Discrete maths</li></ul></div>
+      <div class="card"><h3>Strengths</h3><ul class="chips"><li>Problem solving</li><li>Analytical thinking</li><li>Logical reasoning</li><li>Teamwork</li></ul></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="eyebrow">06 / experience</div><h2 class="s">Experience and certifications</h2>
+    <div class="card ex">
+      <div><time>Aug 2026</time><p><b>Data Analytics Job Simulation, Deloitte (Forage)</b><span>Practical tasks in data analysis and forensic technology.</span></p></div>
+      <div><time>Jun–Jul 2025</time><p><b>IEEE EMBS Student Internship, Pune</b><span>15 June to 15 July 2025.</span></p></div>
+      <div><time>Certificate</time><p><b>Python Certification, Simplilearn</b><span>Variables, data types, control structures and basic programming logic.</span></p></div>
+      <div><time>Workshops</time><p><b>Cybersecurity and Ethical Hacking, IIT Delhi (Techmagh &amp; Tryst)</b><span>Also Web Development (IEEE MEASB); Flutter, Automation and Figma (TACS MEASB); volunteer at Scale Up Conclave.</span></p></div>
+    </div>
+  </section>
+</div>
+
+<footer id="contact"><div class="wrap">
+  <h2>Let’s work with data together.</h2>
+  <p style="color:#b9c6da;margin-bottom:20px">Open to internships, projects and a good maths problem.</p>
+  <div class="lk"><a href="mailto:khanahkhadeejapk@gmail.com">khanahkhadeejapk@gmail.com</a><a href="tel:+918891155950">8891155950</a><a href="https://github.com/khanahkhadeejapk" rel="noopener">GitHub</a><a href="https://linkedin.com/in/khanah-khadeeja-pk-91a50a295" rel="noopener">LinkedIn</a><span>Kondotty, Kerala</span></div>
+</div></footer>
+
+<script>
+(function(){
+  var data=[['Web apps / sites',3,'#2563eb'],['AI / chatbots',2,'#0d9488']];
+  var el=document.getElementById('bars');
+  data.forEach(function(d){
+    var r=document.createElement('div');r.className='bar';
+    r.innerHTML='<span>'+d[0]+'</span><div><i style="background:'+d[2]+'" data-w="'+(d[1]/3*100)+'"></i></div><em>'+d[1]+'</em>';
+    el.appendChild(r);
+  });
+  requestAnimationFrame(function(){setTimeout(function(){
+    el.querySelectorAll('i').forEach(function(i){i.style.width=i.dataset.w+'%'});
+  },150)});
+
+  var rows=[['B.Tech, MEA Engineering College',2023,2026.85,'#2563eb',true],
+            ['Higher Secondary (95.6%)',2020,2022,'#0d9488'],['Secondary (Full A+)',2018,2020,'#f59e0b'],
+            ['IEEE EMBS Internship',2025.45,2025.54,'#7c3aed'],['Deloitte simulation',2026.58,2026.67,'#ef4444']];
+  var x0=210,x1=700,y0=2018,y1=2027,ns='http://www.w3.org/2000/svg',h='';
+  function X(y){return x0+(y-y0)/(y1-y0)*(x1-x0)}
+  for(var y=y0;y<=y1;y++){h+='<line x1="'+X(y)+'" x2="'+X(y)+'" y1="14" y2="206" stroke="#dfe6f0"/><text x="'+X(y)+'" y="232" text-anchor="middle">'+y+'</text>'}
+  rows.forEach(function(r,i){
+    var yy=24+i*36,w=Math.max(X(r[2])-X(r[1]),10);
+    h+='<text class="l" x="0" y="'+(yy+17)+'">'+r[0]+'</text><rect x="'+X(r[1])+'" y="'+yy+'" width="'+w+'" height="24" rx="6" fill="'+r[3]+'"/>';
+    if(r[4])h+='<text x="'+(X(r[1])+10)+'" y="'+(yy+16)+'" style="fill:#fff;font-weight:600">CGPA 8.39</text>';
+  });
+  document.getElementById('tl').innerHTML=h;
+})();
+</script>
+</body>
+</html>
